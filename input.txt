@@ -1,0 +1,105 @@
+=========================================
+FraudAuditor - Demo Prediction Inputs
+=========================================
+You can use these 5 detailed test cases to evaluate the Fraud Prediction AI model. 
+These are formatted to easily copy-paste into the single-prediction web form.
+
+--------------------------------------------------
+SCENARIO 1: High-Risk (Probable Fraud)
+--------------------------------------------------
+Fid: FID-9901
+ClaimID: CLM-10293
+ClaimDt: 2026-05-10
+Provider: PRV-88X
+Sum_Insured: 500000
+InscClaimAmtReimbursed: 450000
+AttendingPhysician: PHY-001
+ClmDiagnosisCode_1: 410 (Heart Attack)
+Claimed_Amount: 480000
+Glucose: 180
+BloodPressure: 95
+SkinThickness: 30
+Insulin: 120
+BMI: 34.5
+DiabetesPedigreeFunction: 0.85
+Age: 62
+
+--------------------------------------------------
+SCENARIO 2: Low-Risk (Normal Transaction)
+--------------------------------------------------
+Fid: FID-9902
+ClaimID: CLM-10294
+ClaimDt: 2026-05-12
+Provider: PRV-22A
+Sum_Insured: 100000
+InscClaimAmtReimbursed: 5000
+AttendingPhysician: PHY-055
+ClmDiagnosisCode_1: 462 (Sore Throat)
+Claimed_Amount: 5500
+Glucose: 95
+BloodPressure: 80
+SkinThickness: 20
+Insulin: 45
+BMI: 24.1
+DiabetesPedigreeFunction: 0.25
+Age: 35
+
+--------------------------------------------------
+SCENARIO 3: Medium-Risk (Suspicious Billing)
+--------------------------------------------------
+Fid: FID-9903
+ClaimID: CLM-10295
+ClaimDt: 2026-05-15
+Provider: PRV-44C
+Sum_Insured: 250000
+InscClaimAmtReimbursed: 240000
+AttendingPhysician: PHY-112
+ClmDiagnosisCode_1: 250 (Diabetes)
+Claimed_Amount: 245000
+Glucose: 140
+BloodPressure: 85
+SkinThickness: 25
+Insulin: 0
+BMI: 29.8
+DiabetesPedigreeFunction: 0.60
+Age: 55
+
+--------------------------------------------------
+SCENARIO 4: High-Risk (Inconsistent Vitals)
+--------------------------------------------------
+Fid: FID-9904
+ClaimID: CLM-10296
+ClaimDt: 2026-05-20
+Provider: PRV-99Z
+Sum_Insured: 750000
+InscClaimAmtReimbursed: 700000
+AttendingPhysician: PHY-999
+ClmDiagnosisCode_1: 434 (Stroke)
+Claimed_Amount: 720000
+Glucose: 200
+BloodPressure: 110
+SkinThickness: 40
+Insulin: 250
+BMI: 41.2
+DiabetesPedigreeFunction: 1.10
+Age: 70
+
+--------------------------------------------------
+SCENARIO 5: Low-Risk (Routine Checkup)
+--------------------------------------------------
+Fid: FID-9905
+ClaimID: CLM-10297
+ClaimDt: 2026-05-22
+Provider: PRV-11B
+Sum_Insured: 50000
+InscClaimAmtReimbursed: 1000
+AttendingPhysician: PHY-022
+ClmDiagnosisCode_1: V70 (General Exam)
+Claimed_Amount: 1200
+Glucose: 105
+BloodPressure: 75
+SkinThickness: 15
+Insulin: 30
+BMI: 22.5
+DiabetesPedigreeFunction: 0.30
+Age: 28
